@@ -1,0 +1,1 @@
+This repository contains a Jupyter notebook and dataset for a simple, end-to-end **supervised learning** comparison on the Breast Cancer dataset. The workflow demonstrates data cleaning, train/test split, training multiple models, and evaluating performance.
